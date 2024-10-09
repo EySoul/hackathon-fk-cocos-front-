@@ -1,0 +1,25 @@
+.main{
+
+}
+.main img    {
+    width: 100%;
+}
+
+.main .cart_conteiner {
+    width: 400px;
+    height: 400px;
+    background-color: #EE1034;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+
+    
+}
+.cart_conteiner div{
+    font-size: 22px;
+    font-family: "";
+    display: inline-block;
+    color: white;
+}

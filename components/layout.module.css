@@ -13,8 +13,11 @@
 .nav .img {
     position: relative;
     top: 2px;
+    justify-self: left;
 }
 .nav li:not(.img){
     font-size: larger;
     list-style: none;
+    font-family: "MuseoSansCyrl";
+    font-weight: 700;
 }

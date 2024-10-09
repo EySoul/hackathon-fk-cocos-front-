@@ -1,7 +1,14 @@
+import teamphoto from "@/images/teamphoto.png"
+import Image from "next/image"
+import styles from "@/app/main.module.css"
+import HomeMatchCard from "@/components/homeCoponents/HomeMatchCard"
+
 
 export default function Home() {
   return (
-    <div>
+    <div className={styles.main}>
+      <Image src={teamphoto} alt="team photo" width={1824} height={1001} />
+      <HomeMatchCard />
     </div>
   )
 }
