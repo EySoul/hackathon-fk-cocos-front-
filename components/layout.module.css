@@ -1,0 +1,20 @@
+.nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 5%;
+    background-color: #E11738;
+    color: white;
+    position: sticky;
+    height: 72px;
+    top: 0;
+}
+.nav .img {
+    position: relative;
+    top: 2px;
+}
+.nav li:not(.img){
+    font-size: larger;
+    list-style: none;
+}
