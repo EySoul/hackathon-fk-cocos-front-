@@ -2,6 +2,7 @@ import teamphoto from "@/images/teamphoto.png"
 import Image from "next/image"
 import styles from "@/app/main.module.css"
 import HomeMatchCard from "@/components/homeCoponents/HomeMatchCard"
+import NewsComponent from "@/components/homeCoponents/news/NewsComponent"
 
 
 export default function Home() {
@@ -12,6 +13,9 @@ export default function Home() {
         <HomeMatchCard />
         <HomeMatchCard />
         <HomeMatchCard /> 
+      </div>
+      <div className={styles.news_section}>
+        <NewsComponent />
       </div>
     </div>
   )

@@ -15,7 +15,7 @@
     top: 2px;
     justify-self: left;
 }
-.nav li:not(.img){
+.nav li{
     font-size: larger;
     list-style: none;
     font-family: "MuseoSansCyrl";

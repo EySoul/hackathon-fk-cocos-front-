@@ -1,0 +1,41 @@
+.news_text {
+    font-size: 30px;
+    font-family: "MuseoSansCyrl";
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+.news_wrapper{
+    max-width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.news_box{
+    min-width: 400;
+    min-height: 500;
+    background-color: #DFDFDF;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 80px rgba(0, 0, 0, 0.4); /* Смещение 10px по x и y, размытие 20px, цвет тени */
+}
+.news_box div {
+    height: 100px;
+    display: inline-block;
+    align-self: center;
+    align-content: center;
+    font-family: "MuseoSansCyrl";
+    font-size: 16px;
+    font-weight: 700;
+    
+}
+@media (max-width: 768px) {
+    .news_wrapper {
+        flex-direction: column; /* Вертикальное расположение при маленьком экране */
+        align-items: stretch; /* Растянуть элементы по ширине контейнера */
+    }
+
+    .news_box {
+        width: 100%; /* Занять всю ширину контейнера */
+        margin-top: 10px;
+    }
+}

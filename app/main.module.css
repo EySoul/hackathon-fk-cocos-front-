@@ -16,9 +16,6 @@
     box-shadow: 0 0 80px rgba(0, 0, 0, 0.4); /* Смещение 10px по x и y, размытие 20px, цвет тени */
     
 }
-.main .card::after{
-    box-shadow: none;
-}
 .card_wrapper{
     display: flex;
     justify-content: space-around;
@@ -34,4 +31,29 @@
 }
 .btn{
     margin-bottom: 40px;
+    display: inline-block;
+    background-color: #EE1034;
+    padding: 10px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Плавный переход */
+}
+.btn:hover{
+    background-color: #ff0000; /* Цвет фона при наведении */
+}
+.news_section{
+    margin-top: 100px;
+    margin-left: 50px;
+}
+
+@media (max-width: 768px) {
+    .card_wrapper {
+        flex-direction: column; /* Вертикальное расположение при маленьком экране */
+        align-items: stretch; /* Растянуть элементы по ширине контейнера */
+    }
+
+    .card {
+        width: 100%; /* Занять всю ширину контейнера */
+        margin-top: 10px;
+    }
 }
