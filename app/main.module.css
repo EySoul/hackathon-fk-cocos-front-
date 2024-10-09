@@ -5,7 +5,7 @@
     width: 100%;
 }
 
-.main .cart_conteiner {
+.main .card {
     width: 400px;
     height: 400px;
     background-color: #EE1034;
@@ -13,13 +13,25 @@
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-
-
+    box-shadow: 0 0 80px rgba(0, 0, 0, 0.4); /* Смещение 10px по x и y, размытие 20px, цвет тени */
     
 }
-.cart_conteiner div{
-    font-size: 22px;
+.main .card::after{
+    box-shadow: none;
+}
+.card_wrapper{
+    display: flex;
+    justify-content: space-around;
+}
+.card div{
+    font-size: 30px;
     font-family: "";
     display: inline-block;
     color: white;
+}
+.card .data{
+    margin-top: 50px;
+}
+.btn{
+    margin-bottom: 40px;
 }
