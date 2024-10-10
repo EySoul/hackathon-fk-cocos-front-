@@ -3,6 +3,7 @@
 }
 .main img    {
     width: 100%;
+    height: auto;
 }
 
 .main .card {
@@ -13,18 +14,25 @@
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    box-shadow: 0 0 80px rgba(0, 0, 0, 0.4); /* Смещение 10px по x и y, размытие 20px, цвет тени */
+    box-shadow: 0 0 80px rgba(241, 7, 7, 0.4); /* Смещение 10px по x и y, размытие 20px, цвет тени */
     
 }
 .card_wrapper{
     display: flex;
     justify-content: space-around;
+    margin-top: 50px;
+    box-shadow: 0 0 20px rgba(217, 105, 105, 0.4); /* Смещение 10px по x и y, размытие 20px, цвет тени */
+    padding-top: 100px;
+    padding-bottom: 100px;
+    align-items: center;
 }
 .card div{
     font-size: 30px;
     font-family: "";
     display: inline-block;
     color: white;
+    transition: 0.3s ease; /* Плавный переход */
+
 }
 .card .data{
     margin-top: 50px;
@@ -43,17 +51,26 @@
 }
 .news_section{
     margin-top: 100px;
-    margin-left: 50px;
+}
+.card:hover{
+    transform: scale(1.02);
 }
 
 @media (max-width: 768px) {
     .card_wrapper {
         flex-direction: column; /* Вертикальное расположение при маленьком экране */
-        align-items: stretch; /* Растянуть элементы по ширине контейнера */
+        align-items: center;
     }
 
     .card {
         width: 100%; /* Занять всю ширину контейнера */
-        margin-top: 10px;
+        margin-bottom: 50px;
     }
+    .main img{
+        max-width: 100%;
+    }
+}
+
+.h1{
+    margin-left: 50px;
 }

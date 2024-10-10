@@ -4,7 +4,7 @@ import OneNewsConponent from "./OneNewsConponent"
 export default function NewsComponent() {
     return(
         <div>
-            <div className={styles.news_text}>Новости</div>
+            <h1 className={styles.news_text}>Новости</h1>
             <div className={styles.news_wrapper}>
                 <OneNewsConponent />
                 <OneNewsConponent />

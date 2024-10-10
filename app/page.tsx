@@ -9,6 +9,7 @@ export default function Home() {
   return (
     <div className={styles.main}>
       <Image src={teamphoto} alt="team photo" width={1824} height={1001} />
+      <h1 className={styles.h1}>Ближайшие матчи</h1>
       <div className={styles.card_wrapper}>
         <HomeMatchCard />
         <HomeMatchCard />
