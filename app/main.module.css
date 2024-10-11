@@ -1,3 +1,4 @@
+
 .main{
 
 }
@@ -25,13 +26,13 @@
     padding-top: 100px;
     padding-bottom: 100px;
     align-items: center;
+    background-image: url("/app/favicon.ico");
 }
 .card div{
     font-size: 30px;
     font-family: "";
     display: inline-block;
     color: white;
-    transition: 0.3s ease; /* Плавный переход */
 
 }
 .card .data{
@@ -51,6 +52,10 @@
 }
 .news_section{
     margin-top: 100px;
+}
+.card{
+    transition: transform 0.2s ease-in-out; /* Плавный переход */
+    border-radius: 10px;
 }
 .card:hover{
     transform: scale(1.02);
