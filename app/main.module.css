@@ -26,7 +26,7 @@
     padding-top: 100px;
     padding-bottom: 100px;
     align-items: center;
-    background-image: url("/app/favicon.ico");
+    background-image: url("/");
 }
 .card div{
     font-size: 30px;
